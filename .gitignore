@@ -1,0 +1,27 @@
+# Local and customer assets must stay outside this repository.
+AGENTS.md
+MEMORY.md
+*.blend
+*.blend[0-9]
+*.ai
+*.pdf
+*.svg
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.exr
+*.mp4
+*.mov
+*.avi
+*.zip
+*.log
+__pycache__/
+frames/
+outputs/
+input-before.json
+input-after.json
+verification.json
+visual-review.json
+closed-pose.json
